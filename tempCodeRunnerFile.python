@@ -1,0 +1,10 @@
+passwords=input('enter your password')
+print(passwords)
+password="letgo"
+guesed="be your self"
+if password==guesed:
+    print("true")
+else:
+    print('false')
+for password in range(4):
+    print(password)
